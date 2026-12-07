@@ -31,6 +31,12 @@ skills fall back to manual mode when MCP is unavailable.
 3. Check skill triggering: say "design a screen" and verify stitch-studio routes
 4. Check MCP: `/mcp` to verify stitch server connection
 
+### Housekeeping
+
+- Local test runs (`claude --plugin-dir .`) leave `.stitch-credits.log` (from `scripts/credit-logger.sh`) and any generated `stitch-outputs/` or `Design/Prototyping/stitch-outputs/` screens in the working directory; delete them when testing is done and never commit them.
+- Remove superseded reference files and examples under `skills/*/references/` and `skills/*/examples/` instead of keeping old variants beside current ones.
+- When a skill, agent, hook, or MCP setting is added, renamed, or changed, update `README.md`, `docs/skills-index.md`, `docs/mcp-setup.md`, `.claude-plugin/marketplace.json`, and the Structure counts above in the same change.
+
 ### Skill Architecture
 
 ```
